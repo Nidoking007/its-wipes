@@ -13,6 +13,6 @@ export function Header() {
   return <><header className={`site-header ${scrolled ? "site-header--scrolled" : ""}`}><Container className="site-header__inner">
     <a className="logo" href="#top" aria-label="ITS Wipes — на главную">ITS <b>Wipes</b></a>
     <nav className="desktop-nav" aria-label="Основная навигация">{navigation.slice(0, 5).map(([label, id]) => <a key={id} href={`#${id}`}>{label}</a>)}</nav>
-    <div className="header-actions"><a className="header-phone" href="tel:[PHONE]" onClick={() => trackEvent("phone_click", { source: "header" })}>[PHONE]</a><button type="button" className="button button--primary header-cta" onClick={() => openLeadForm({ sourceSection: "header", intent: "commercial-offer" })}>Запросить КП</button><button type="button" className="menu-button" onClick={() => setMenuOpen(true)} aria-label="Открыть меню" aria-expanded={menuOpen}><Menu /></button></div>
+    <div className="header-actions"><a className="header-phone" href="tel:+78002221807" onClick={() => trackEvent("phone_click", { source: "header" })}>8 (800) 222-18-07</a><button type="button" className="button button--primary header-cta" onClick={() => openLeadForm({ sourceSection: "header", intent: "commercial-offer" })}>Запросить КП</button><button type="button" className="menu-button" onClick={() => setMenuOpen(true)} aria-label="Открыть меню" aria-expanded={menuOpen}><Menu /></button></div>
   </Container></header><MobileMenu open={menuOpen} onClose={() => setMenuOpen(false)} /></>;
 }
