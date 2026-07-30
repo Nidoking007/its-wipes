@@ -8,8 +8,8 @@ export function HeroSection() { return <section id="top" className="hero"><Conta
     <div className="hero__actions"><Button type="button" onClick={() => openLeadForm({ sourceSection: "hero", intent: "material-selection" })}>Подобрать материал <ArrowDown /></Button><Button type="button" variant="secondary" onClick={() => openLeadForm({ sourceSection: "hero", intent: "commercial-offer" })}>Запросить КП</Button></div>
     <ul className="hero__benefits">{["Подбор под отрасль и задачу", "Работа с юридическими лицами", "Документы и сертификаты"].map((item) => <li key={item}><Check />{item}</li>)}</ul><p className="hero__micro">Ответим на заявку, уточним условия применения и предложим подходящие варианты.</p>
   </div>
-  <div className="hero-visual" role="img" aria-label="Профессиональные протирочные материалы в промышленной упаковке">
-    <div className="hero-visual__meta"><span>ITS / INDUSTRIAL</span><span>01—04</span></div><div className="wipes-model"><span className="wipes-model__core" /><span className="wipes-model__sheet">PRO<br />WIPES</span></div>
+  <div className="hero-visual">
+    <img className="hero-visual__image" src="/images/hero-wipes.png" alt="Промышленные протирочные материалы ITS Wipes" loading="eager" fetchPriority="high" />
     <div className="hero-visual__stats"><span><Factory />Для производства</span><span><Layers3 />4 группы материалов</span><span><Ruler />Подбор характеристик</span><span><ShieldCheck />Документы по запросу</span></div>
   </div>
 </Container></section>; }
