@@ -2,7 +2,7 @@ import { BadgeCheck, Building2, ClipboardCheck, Droplets, FileText, Handshake, L
 import type { Application, Benefit, Industry, Material, ProcessStep } from "@/types";
 
 export const navigation = [
-  ["Задачи", "applications"], ["Отрасли", "industries"], ["Материалы", "materials"],
+  ["Направления", "directions"], ["Задачи", "applications"], ["Отрасли", "industries"], ["Материалы", "materials"],
   ["Преимущества", "benefits"], ["Как работаем", "process"], ["Контакты", "contacts"],
 ] as const;
 

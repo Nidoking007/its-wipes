@@ -37,7 +37,7 @@ export function LeadFormSection() {
       <input type="hidden" {...register("sourceSection")} /><input type="hidden" {...register("selectedIndustry")} /><input type="hidden" {...register("selectedMaterial")} /><input type="hidden" {...register("intent")} />
       <label className={`checkbox ${errors.privacyConsent ? "checkbox--error" : ""}`}><input type="checkbox" {...register("privacyConsent")} /><span>Согласен с <a href="[PRIVACY_URL]">политикой конфиденциальности</a> и обработкой персональных данных*</span></label>{errors.privacyConsent && <span className="field-error">{errors.privacyConsent.message}</span>}
       <button type="submit" className="button button--primary submit-button" disabled={isSubmitting}>{isSubmitting ? "Отправляем заявку…" : <>Получить консультацию по материалам <Send /></>}</button><p className="form-micro">Нажимая кнопку, вы соглашаетесь с политикой обработки персональных данных.</p>
-      {status === "success" && <div className="form-status form-status--success" role="status"><CheckCircle2 /><b>Спасибо! Заявка отправлена. Мы свяжемся с вами, чтобы уточнить задачу.</b></div>}{status === "error" && <div className="form-status form-status--error" role="alert"><b>Не удалось отправить заявку. Позвоните нам по номеру 8 (800) 222-18-07 или напишите на sales@itswipes.ru.</b></div>}
+      {status === "success" && <div className="form-status form-status--success" role="status"><CheckCircle2 /><b>Спасибо! Заявка отправлена. Мы свяжемся с вами, чтобы уточнить задачу.</b></div>}{status === "error" && <div className="form-status form-status--error" role="alert"><b>Не удалось отправить заявку. Позвоните нам по номеру 8 (800) 222-18-07 или напишите на sales@its-pure.ru.</b></div>}
     </form></Container></section>;
 }
 
