@@ -9,5 +9,7 @@ import { BenefitsSection } from "@/components/sections/BenefitsSection";
 import { ProcessSection } from "@/components/sections/ProcessSection";
 import { TrustSection } from "@/components/sections/TrustSection";
 import { LeadFormSection } from "@/components/sections/LeadFormSection";
+import { CatalogPage } from "@/components/sections/CatalogPage";
+import { NotFoundPage } from "@/components/sections/NotFoundPage";
 
-export default function App() { return <><a className="skip-link" href="#main">Перейти к содержимому</a><Header /><main id="main"><HeroSection /><DirectionsSection /><ApplicationsSection /><IndustriesSection /><MaterialsSection /><BenefitsSection /><ProcessSection /><TrustSection /><LeadFormSection /></main><Footer /></>; }
+export default function App() { const pathname = window.location.pathname.replace(/\/+$/, "") || "/"; const page = pathname === "/" ? <main id="main"><HeroSection /><DirectionsSection /><ApplicationsSection /><IndustriesSection /><MaterialsSection /><BenefitsSection /><ProcessSection /><TrustSection /><LeadFormSection /></main> : pathname === "/catalog" ? <><CatalogPage /><LeadFormSection /></> : <NotFoundPage />; return <><a className="skip-link" href="#main">Перейти к содержимому</a><Header />{page}<Footer /></>; }

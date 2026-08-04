@@ -12,4 +12,4 @@ export interface LeadPayload {
   selectedIndustry?: string; selectedMaterial?: string; intent: string;
 }
 
-export interface LeadIntentDetail { sourceSection: string; selectedIndustry?: string; selectedMaterial?: string; intent?: string }
+export interface LeadIntentDetail { sourceSection: string; selectedIndustry?: string; selectedMaterial?: string; intent?: string; requestText?: string }
